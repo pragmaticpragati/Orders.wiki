@@ -9,11 +9,7 @@ This page is currently under construction. There is a navigation bar that leads 
 
 Customer Page:  This is the page that opens when the “Customers” button in the navigation bar is clicked.
 
-Screen Shot 2021-07-04 at 11.46.23.png 
-
- 
-
- 
+![](https://github.com/pragmaticpragati/Orders/blob/265a517a7eca8648751bf6ca6a1ed5e7aaeee12b/customerpage.png)
 
 This page has an entry form that allows you to fill in the customer’s name, address, and customer number in the respective text fields. After pressing "submit", the information will then be recorded in the customer database.
 
