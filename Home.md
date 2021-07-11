@@ -1,9 +1,9 @@
 This is the main page of the Clothing Store’s Application developed by Pragati Kharel 2020 – 2021.
 
-![](https://github.com/pragmaticpragati/Orders/blob/265a517a7eca8648751bf6ca6a1ed5e7aaeee12b/homepage.png)
+![](https://github.com/pragmaticpragati/Orders/blob/1305d2c1b4b19d087983e9071d9ca5a968b20c3e/newhome.png)
 
 
-This page is currently under construction. There is a navigation bar that leads to the contents of orders, items, customers, and purchases pages.
+This page displays all the items that are available in the Clothing Store. It allows the user to input new items. There is a navigation bar that leads to the contents of orders, customers, purchases, help, and install script pages.
 
  
 
