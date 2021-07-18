@@ -19,6 +19,8 @@ After you input new customer data in the form and press “submit”, the custom
 
 Orders Page: This is the page that opens when the “Orders” button in the navigation bar is clicked.
 
+https://github.com/pragmaticpragati/Orders/blob/d8b05411fdbfa06102309a4a66b88e939f575728/orders.png
+
 This page has an entry form that allows you to fill in the order details in the respective text fields. After pressing "submit", the information will then be recorded in the order database.
 
 There is also a table that displays all the information that is currently stored in the order database.
